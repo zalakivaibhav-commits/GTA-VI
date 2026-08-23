@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme colors (legacy View system / splash screen fallback) -->
+    <color name="background">#0A0A0F</color>
+    <color name="surface">#13131A</color>
+    <color name="surface_variant">#1E1E2E</color>
+    <color name="neon_pink">#FF2D6B</color>
+    <color name="electric_purple">#A855F7</color>
+    <color name="cyan_accent">#06B6D4</color>
+    <color name="coin_gold">#FFD700</color>
+    <color name="on_background">#F0F0FF</color>
+    <color name="on_surface_muted">#9090AA</color>
+    <color name="correct_green">#22C55E</color>
+    <color name="wrong_red">#EF4444</color>
+</resources>

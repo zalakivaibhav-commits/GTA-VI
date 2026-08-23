@@ -1,0 +1,57 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── users collection ─────────────────────────────────────────────────────
+    // Users can read their own document.
+    // Users CANNOT write directly — all writes go through Cloud Functions.
+    match /users/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false; // Cloud Functions only
+
+      // Notifications subcollection
+      match /notifications/{notifId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow write: if false; // Cloud Functions only
+      }
+    }
+
+    // ── news_posts ─────────────────────────────────────────────────────────
+    match /news_posts/{postId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Admin console / Cloud Functions only
+    }
+
+    // ── quiz_questions ──────────────────────────────────────────────────────
+    match /quiz_questions/{questionId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // ── lucky_draws ────────────────────────────────────────────────────────
+    match /lucky_draws/{drawId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // ── characters ─────────────────────────────────────────────────────────
+    match /characters/{charId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // ── map_locations ──────────────────────────────────────────────────────
+    match /map_locations/{locationId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // ── transactions ───────────────────────────────────────────────────────
+    // Users can read their own transactions. No direct writes allowed.
+    match /transactions/{txId} {
+      allow read: if request.auth != null &&
+                     resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+  }
+}

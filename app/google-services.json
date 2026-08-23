@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "111111111111",
+    "project_id": "leonida-companion-demo",
+    "storage_bucket": "leonida-companion-demo.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111111111111:android:deadbeef12345678",
+        "android_client_info": {
+          "package_name": "com.gtavi.companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEMO_PLACEHOLDER_KEY_NOT_REAL_replace_before_use"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111111111111:android:deadbeef87654321",
+        "android_client_info": {
+          "package_name": "com.gtavi.companion.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEMO_PLACEHOLDER_KEY_NOT_REAL_replace_before_use"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,25 @@
+.gradle
+.idea
+*.iml
+local.properties
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.keystore
+*.jks
+
+# Firebase — never commit real google-services.json
+# The placeholder is kept for structure; real file goes in same location
+# app/google-services.json   ← uncomment this line if you want to gitignore it
+
+# Functions build output
+functions/lib/
+functions/node_modules/
+
+# Proguard mapping (keep for release debugging)
+# app/build/outputs/mapping/
+
+# OS files
+.DS_Store
+Thumbs.db

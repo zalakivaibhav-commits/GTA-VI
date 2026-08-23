@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#0A0A0F"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+    <!-- Neon pink outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF2D6B"
+        android:strokeWidth="3"
+        android:pathData="M54,12 A42,42 0 1 1 53.99,12 Z"/>
+    <!-- "L" lettermark in brand gradient approximation -->
+    <path
+        android:fillColor="#FF2D6B"
+        android:pathData="M36,32 L44,32 L44,72 L72,72 L72,80 L36,80 Z"/>
+    <!-- Purple accent dot -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M66,40 A6,6 0 1 1 65.99,40 Z"/>
+    <!-- Cyan accent dot -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M74,56 A4,4 0 1 1 73.99,56 Z"/>
+</vector>
